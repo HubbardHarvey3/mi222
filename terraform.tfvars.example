@@ -1,0 +1,2 @@
+# Copy to terraform.tfvars (which is not committed) and fill in real addresses.
+notify_recipients = ["you@example.com", "ministry@example.com"]

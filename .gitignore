@@ -1,0 +1,9 @@
+.terraform/
+.build/
+*.tfstate
+*.tfstate.*
+crash.log
+__pycache__/
+tfplan
+terraform.tfvars
+plan.md
